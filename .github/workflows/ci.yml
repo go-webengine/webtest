@@ -63,5 +63,5 @@ jobs:
 
       - name: govulncheck
         run: |
-          go install golang.org/x/vuln/cmd/govulncheck@latest
+          go -C "${{ github.workspace }}/tools/govulncheck" install golang.org/x/vuln/cmd/govulncheck
           govulncheck ./...
