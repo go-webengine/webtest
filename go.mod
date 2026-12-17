@@ -29,7 +29,7 @@ go 1.27.5
 
 require (
 	github.com/go-webengine/engine v0.51.0
-	github.com/hashicorp/hcl/v2 v2.25.0
+	github.com/hashicorp/hcl/v2 v2.26.0
 	github.com/spf13/cobra v1.10.2
 	github.com/zclconf/go-cty v1.20.1
 )
